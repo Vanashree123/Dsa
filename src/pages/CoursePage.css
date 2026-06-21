@@ -1,0 +1,404 @@
+/* ==========================
+   Course Layout
+========================== */
+
+.course-layout{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    min-height:calc(100vh - 140px);
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 5%;
+    background:#050816;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo-link{
+    text-decoration:none;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:700;
+    background:linear-gradient(
+        90deg,
+        #8b5cf6,
+        #06b6d4,
+        #ffffff
+    );
+  background-clip:text;
+  -webkit-background-clip:text;
+
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-btn{
+    border:1px solid #8b5cf6;
+    background:transparent;
+    color:#8b5cf6;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.nav-btn:hover{
+    background:#8b5cf6;
+    color:white;
+}
+
+/* ==========================
+   Sidebar
+========================== */
+
+.playlist{
+    background:#0f172a;
+    padding:25px;
+    overflow-y:auto;
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+.playlist h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+.playlist-item{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.playlist-item:hover{
+    transform:translateX(5px);
+}
+
+.playlist-item.active{
+    border-color:#8b5cf6;
+    background:rgba(139,92,246,.15);
+}
+
+.playlist-item h4{
+    color:white;
+    margin-bottom:8px;
+}
+
+.playlist-item p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+/* ==========================
+   Main Section
+========================== */
+
+.video-section{
+    background:#050816;
+    padding:40px;
+}
+
+.video-section h1{
+    color:white;
+    margin-bottom:20px;
+}
+
+/* ==========================
+   Progress Bar
+========================== */
+
+.progress-container{
+    margin-bottom:25px;
+}
+
+.progress-header{
+    display:flex;
+    justify-content:space-between;
+    color:white;
+    margin-bottom:10px;
+}
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#1e293b;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        #8b5cf6,
+        #06b6d4
+    );
+    transition:.4s;
+}
+
+/* ==========================
+   Video
+========================== */
+
+.video-section iframe{
+    width:100%;
+    aspect-ratio:16/9;
+    height:auto;
+    border:none;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+/* ==========================
+   Actions
+========================== */
+
+.video-actions{
+    margin-bottom:25px;
+}
+
+.complete-btn{
+    border:none;
+    padding:12px 24px;
+    border-radius:12px;
+    background:linear-gradient(
+        135deg,
+        #22c55e,
+        #16a34a
+    );
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.complete-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   Content Box
+========================== */
+
+.content-box{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:20px;
+}
+
+.content-box h2{
+    color:white;
+    margin-bottom:15px;
+}
+
+.content-box p{
+    color:#94a3b8;
+    line-height:1.8;
+}
+
+/* ==========================
+   Notes Button
+========================== */
+
+.notes-btn{
+    display:inline-block;
+    padding:12px 24px;
+    border-radius:12px;
+    background:linear-gradient(
+        135deg,
+        #8b5cf6,
+        #06b6d4
+    );
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.notes-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   Footer
+========================== */
+
+.footer{
+    text-align:center;
+    padding:25px;
+    background:#050816;
+    border-top:1px solid rgba(255,255,255,.08);
+    color:#94a3b8;
+}
+
+.footer span{
+    color:#8b5cf6;
+    font-weight:600;
+}
+
+/* ==========================
+   Tablet Devices
+========================== */
+
+@media (max-width: 768px){
+
+    .course-layout{
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+        padding:15px 20px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+
+    .nav-btn{
+        width:100%;
+        max-width:250px;
+    }
+
+    .playlist{
+        border-right:none;
+        border-bottom:1px solid rgba(255,255,255,.08);
+        padding:20px;
+    }
+
+    .video-section{
+        padding:20px;
+    }
+
+    .video-section h1{
+        font-size:24px;
+    }
+
+    .content-box{
+        padding:20px;
+    }
+
+    .progress-header{
+        flex-direction:column;
+        gap:8px;
+    }
+}
+
+/* ==========================
+   Mobile Devices
+========================== */
+
+@media (max-width: 576px){
+
+    .navbar{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    .nav-btn{
+        width:100%;
+        padding:12px;
+    }
+
+    .playlist{
+        padding:15px;
+    }
+
+    .playlist h2{
+        font-size:20px;
+    }
+
+    .playlist-item{
+        padding:12px;
+    }
+
+    .playlist-item h4{
+        font-size:16px;
+    }
+
+    .playlist-item p{
+        font-size:13px;
+    }
+
+    .video-section{
+        padding:15px;
+    }
+
+    .video-section h1{
+        font-size:20px;
+    }
+
+    .complete-btn,
+    .notes-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .content-box{
+        padding:15px;
+    }
+
+    .content-box h2{
+        font-size:20px;
+    }
+
+    .content-box p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .footer{
+        padding:20px 10px;
+        font-size:14px;
+    }
+}
+
+/* ==========================
+   Extra Small Devices
+========================== */
+
+@media (max-width: 400px){
+
+    .logo{
+        font-size:20px;
+    }
+
+    .playlist-item h4{
+        font-size:14px;
+    }
+
+    .playlist-item p{
+        font-size:12px;
+    }
+
+    .content-box h2{
+        font-size:18px;
+    }
+
+    .content-box p{
+        font-size:13px;
+    }
+
+    .complete-btn,
+    .notes-btn{
+        font-size:14px;
+        padding:10px;
+    }
+}
