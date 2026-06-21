@@ -1,4 +1,4 @@
-import "./Dashboard.css";
+import "./DashBoard.css";
 import modules from "../data/modules";
 import { Link } from "react-router-dom";
 
